@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Water Delivery Solutions — Schedule a Demo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0a74da; min-height: 100vh;
+      display: flex; align-items: center; justify-content: center; padding: 40px 20px;
+    }
+    .wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 0; max-width: 900px; width: 100%; min-height: 560px; border-radius: 14px; overflow: hidden; box-shadow: 0 8px 40px rgba(0,0,0,0.4); }
+    .left { background: #0862b8; padding: 44px 36px; display: flex; flex-direction: column; justify-content: center; }
+    .left h1 { font-size: 34px; font-weight: 800; color: white; margin-bottom: 16px; line-height: 1.2; }
+    .left p { font-size: 15px; color: #bfdbfe; line-height: 1.6; margin-bottom: 28px; }
+    .logos { display: flex; gap: 10px; flex-wrap: wrap; }
+    .logo-badge { background: white; border-radius: 6px; padding: 6px 10px; font-size: 11px; font-weight: 700; color: #1e40af; }
+    .right { background: #1f2937; padding: 36px 32px; }
+    .right-title { font-size: 22px; font-weight: 700; color: white; margin-bottom: 4px; }
+    .right-title span { color: #60a5fa; }
+    .right-sub { font-size: 13px; color: #9ca3af; margin-bottom: 22px; line-height: 1.5; }
+    .field { margin-bottom: 15px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: #d1d5db; margin-bottom: 5px; }
+    .req { color: #ef4444; }
+    input, select {
+      width: 100%; padding: 10px 12px;
+      background: #374151; border: 1.5px solid #4b5563;
+      border-radius: 7px; font-size: 13px; color: white;
+      outline: none; transition: border-color 0.2s; font-family: inherit;
+    }
+    input::placeholder { color: #6b7280; }
+    select option { background: #374151; color: white; }
+    input:focus, select:focus { border-color: #60a5fa; }
+    .phone-row { display: grid; grid-template-columns: 130px 1fr; gap: 8px; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    button {
+      width: 100%; background: #1d4ed8; color: white; border: none;
+      padding: 13px; border-radius: 8px; font-size: 15px; font-weight: 700;
+      cursor: pointer; transition: background 0.2s; margin-top: 4px;
+    }
+    button:hover { background: #1e40af; }
+    button:disabled { background: #374151; cursor: not-allowed; }
+    .status {
+      margin-top: 12px; padding: 10px 14px; border-radius: 7px;
+      font-size: 13px; text-align: center; display: none;
+    }
+    .status.success { background: #064e3b; color: #6ee7b7; border: 1px solid #065f46; }
+    .status.error   { background: #7f1d1d; color: #fca5a5; border: 1px solid #991b1b; }
+    @media (max-width: 640px) { .wrapper { grid-template-columns: 1fr; } .left { padding: 30px 24px; } .left h1 { font-size: 24px; } }
+  </style>
+</head>
+<body>
+<div class="wrapper">
+  <div class="left">
+    <h1>Empowering Water Businesses</h1>
+    <p>We would be happy to hear from you. Simply provide your business information in the form below to receive the best-fitting online water delivery solution.</p>
+    <div class="logos">
+      <span class="logo-badge">MONTAUK</span>
+      <span class="logo-badge">WOW</span>
+      <span class="logo-badge">ARTOS</span>
+      <span class="logo-badge">H₇ZERO</span>
+    </div>
+  </div>
+  <div class="right">
+    <h2 class="right-title">Get a <span>Free Demo</span> of our water delivery software</h2>
+    <p class="right-sub">We would love to help you. Just fill out the form, and we will get back to you.</p>
+
+    <form id="form">
+      <div class="field">
+        <label>Contact Person Name <span class="req">*</span></label>
+        <input name="context_person_name" type="text" placeholder="John Smith" required>
+      </div>
+      <div class="field">
+        <label>Your Business name <span class="req">*</span></label>
+        <input name="your_business_name" type="text" placeholder="Aqua Delivery Co." required>
+      </div>
+      <div class="field">
+        <label>Phone Number</label>
+        <div class="phone-row">
+          <select name="phone_country">
+            <option value="IN">India (भारत)</option>
+            <option value="US">United States</option>
+            <option value="CA">Canada</option>
+            <option value="GB">UK</option>
+            <option value="AU">Australia</option>
+            <option value="AE">UAE</option>
+          </select>
+          <input name="phone_number" type="tel" placeholder="+91">
+        </div>
+      </div>
+      <div class="field">
+        <label>Email <span class="req">*</span></label>
+        <input name="email" type="email" placeholder="john@aquadelivery.com" required>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label>No. of Employees? <span class="req">*</span></label>
+          <select name="number_of_employees" required>
+            <option value="">No. of Employees?*</option>
+            <option>1-5</option>
+            <option>5-10</option>
+            <option>10-20</option>
+            <option>20-30</option>
+            <option>40-50</option>
+            <option>500-1,000</option>
+            <option>1,000+</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Customers served in a month? <span class="req">*</span></label>
+          <select name="customer_served_in_a_month" required>
+            <option value="">Customers served in a month?*</option>
+            <option>&lt; 100</option>
+            <option>100-500</option>
+            <option>500-1,000</option>
+            <option>1,000-5,000</option>
+            <option>5,000-10,000</option>
+            <option>10,000+</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Type of Customers served?</label>
+        <select name="types_of_customers_served">
+          <option value="">Type of Customers served?</option>
+          <option>Residential</option>
+          <option>Commercial / B2B</option>
+          <option>Both Residential and Commercial</option>
+        </select>
+      </div>
+      <button type="submit" id="btn">Schedule Demo</button>
+    </form>
+    <div class="status" id="status"></div>
+  </div>
+</div>
+<script>
+const SUBMIT_URL = 'https://lead-automation.staging02.com/submit';
+document.getElementById('form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById('btn');
+  const statusEl = document.getElementById('status');
+  btn.disabled = true; btn.textContent = 'Sending…';
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  data.source = 'wds';
+  try {
+    await fetch(SUBMIT_URL, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    statusEl.className = 'status success';
+    statusEl.textContent = '✅ Pipeline triggered — lead sent to automation.';
+    statusEl.style.display = 'block';
+    e.target.reset();
+  } catch (err) {
+    statusEl.className = 'status error';
+    statusEl.textContent = '⚠️ Could not reach server: ' + err.message;
+    statusEl.style.display = 'block';
+  }
+  btn.disabled = false; btn.textContent = 'Schedule Demo';
+});
+</script>
+</body>
+</html>
